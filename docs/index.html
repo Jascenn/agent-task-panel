@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+  [INPUT]: 产品信息、下载地址和浏览器时钟。
+  [OUTPUT]: 功能介绍、安装入口和品牌署名。
+  [POS]: AgentTaskPanel 公开官网。
+  [PROTOCOL]: Update this header on change, then check AGENTS.md
+-->
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -483,7 +489,7 @@
 
 <footer>
   <div class="wrap row">
-    <span>© 2026 AgentTaskPanel · 由 <a href="https://lingyi.bio">凌一</a> / <a href="https://github.com/Jascenn">Jascenn</a> 制作</span>
+    <span>© <span id="copyright-years">2026</span> AgentTaskPanel · 由 <a href="https://lingyi.bio">凌一</a> / <a href="https://github.com/Jascenn">Jascenn</a> 制作</span>
     <span>MIT License</span>
     <a href="https://github.com/Jascenn/agent-task-panel">GitHub</a>
     <a href="https://github.com/Jascenn/agent-task-panel/blob/main/CHANGELOG.md">更新日志</a>
@@ -493,6 +499,9 @@
 </footer>
 
 <script>
+  const copyrightYear = new Date().getFullYear();
+  if (copyrightYear > 2026) document.getElementById('copyright-years').textContent = `2026–${copyrightYear}`;
+
   // 滚动入场
   const els = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {

@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- The website footer now updates its copyright year when the page opens.
+
 ## [0.4.1] - 2026-11-07
 
 ### Fixed
